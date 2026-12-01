@@ -175,18 +175,18 @@ where
                 detected = Some(spaces);
                 break;
             }
-            if let Some(d) = detected {
-                if max_empty_spaces > d {
-                    let err = Error::from_input(input).add_context(
+            if let Some(d) = detected
+                && max_empty_spaces > d
+            {
+                let err = Error::from_input(input).add_context(
                     input,
                     &start,
                     StrContext::Expected(StrContextValue::Description(
                         "a leading all-space line must not have more spaces than the first non-empty line",
                     )),
                 );
-                    input.reset(&start);
-                    return Err(err);
-                }
+                input.reset(&start);
+                return Err(err);
             }
             input.reset(&start);
             Ok(DetectedIndentation {
