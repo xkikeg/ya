@@ -147,7 +147,7 @@ pub(super) struct DetectedIndentation {
 #[doc(alias = "c-indentation-indicator")]
 pub(super) fn detect_indentation<'i, Input, Error>(
     indent_level: IndentLevel,
-) -> impl Parser<Input, DetectedIndentation, Error>
+) -> impl Parser<Input, DetectedIndentation, Error> + use<Input, Error>
 where
     Input: InputStream<'i>,
     Error: ParserError<Input>,
@@ -203,7 +203,7 @@ where
 #[doc(alias = "b-chomped-last")]
 pub(super) fn chomped_last<'i, Input, Error>(
     chomping: ChompingMode,
-) -> impl Parser<Input, &'static str, Error>
+) -> impl Parser<Input, &'static str, Error> + use<Input, Error>
 where
     Input: InputStream<'i>,
     Error: ParserError<Input>,
