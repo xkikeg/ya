@@ -348,13 +348,9 @@ fn is_dec_int(s: &str) -> bool {
     is_digits(strip_sign(s), |c| c.is_ascii_digit())
 }
 
-/// Strips a leading `-`/`+` sign, if present. A tiny helper rather than
-/// `s.strip_prefix(['-', '+'])`, since array/slice char patterns for `strip_prefix`/`find` need
-/// Rust 1.71, one past this crate's declared `rust-version = "1.70.0"`.
+/// Strips a leading `-`/`+` sign, if present.
 fn strip_sign(s: &str) -> &str {
-    s.strip_prefix('-')
-        .or_else(|| s.strip_prefix('+'))
-        .unwrap_or(s)
+    s.strip_prefix(['-', '+']).unwrap_or(s)
 }
 
 fn is_radix_int(s: &str, prefix: &str, digit: fn(char) -> bool) -> bool {
