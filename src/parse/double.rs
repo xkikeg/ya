@@ -1,11 +1,11 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, delimited, fail, not, opt, peek, preceded, repeat, trace},
     error::{StrContext, StrContextValue},
     stream::AsChar,
     token::{any, literal, one_of, take_while},
-    Parser,
 };
 
 use super::{

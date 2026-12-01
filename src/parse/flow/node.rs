@@ -1,5 +1,5 @@
 use winnow::combinator::alt;
-use winnow::{combinator::opt, combinator::preceded, combinator::trace, Parser};
+use winnow::{Parser, combinator::opt, combinator::preceded, combinator::trace};
 
 use crate::parse::{
     alias::alias_node, context::FlowOrKey, error::ParserError, flow::content::flow_content,

@@ -1,8 +1,8 @@
 //! Defines [`InputStream`] which is just a trait alias.
 
 use winnow::{
-    stream::{self, AsBStr, Compare, Location, Stream, StreamIsPartial},
     LocatingSlice, Stateful,
+    stream::{self, AsBStr, Compare, Location, Stream, StreamIsPartial},
 };
 
 use super::anchor::AnchorStore;

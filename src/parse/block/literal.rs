@@ -1,9 +1,9 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{not, opt, preceded, repeat, trace},
     token::take_while,
-    Parser,
 };
 
 use super::header::{self, ChompingMode};

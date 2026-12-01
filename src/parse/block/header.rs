@@ -1,10 +1,10 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, eof, opt, repeat, terminated, trace},
     error::{StrContext, StrContextValue},
     token::{one_of, take_while},
-    Parser,
 };
 
 use crate::parse::{

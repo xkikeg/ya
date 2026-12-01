@@ -1,7 +1,7 @@
 use std::hint::black_box;
 
-use criterion::{criterion_group, criterion_main, Criterion};
-use winnow::{error::ContextError, Parser};
+use criterion::{Criterion, criterion_group, criterion_main};
+use winnow::{Parser, error::ContextError};
 use ya::parse::{context::FlowIn, flow::seq::flow_sequence, input::Input, spaces::IndentLevel};
 
 // Actually this benchmark is now not needed,

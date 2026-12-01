@@ -24,11 +24,11 @@
 use std::cell::RefCell;
 use std::collections::HashMap;
 use std::fmt::Write as _;
-use std::panic::{catch_unwind, AssertUnwindSafe};
+use std::panic::{AssertUnwindSafe, catch_unwind};
 use std::path::{Path, PathBuf};
 
 use rstest::rstest;
-use winnow::{error::ContextError, Parser};
+use winnow::{Parser, error::ContextError};
 use ya::parse::yaml_stream;
 use ya::resolve::resolve;
 use ya::value;
@@ -244,7 +244,7 @@ fn check_input(case: &Path, event: &Path) -> Result<(), CaseFailure> {
                     err.offset(),
                     err.inner()
                 ),
-            })
+            });
         }
     };
     // Resolving is a sanity check on `ya`'s own tag machinery (percent-decoding, explicit
@@ -588,7 +588,7 @@ fn parse_oracle_node(
                         entries.push((key, value));
                     }
                     None => {
-                        return Err("unexpected end of event stream inside a mapping".to_string())
+                        return Err("unexpected end of event stream inside a mapping".to_string());
                     }
                 }
             }
@@ -608,7 +608,7 @@ fn parse_oracle_node(
                     }
                     Some(_) => items.push(parse_oracle_node(lines, anchors)?),
                     None => {
-                        return Err("unexpected end of event stream inside a sequence".to_string())
+                        return Err("unexpected end of event stream inside a sequence".to_string());
                     }
                 }
             }

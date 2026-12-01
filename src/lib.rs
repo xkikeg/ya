@@ -50,13 +50,13 @@ pub mod parse;
 pub mod resolve;
 pub mod value;
 
-pub use documents::{parse_document, parse_stream, Documents};
+pub use documents::{Documents, parse_document, parse_stream};
 pub use error::{Error, Excerpt, OwnedParseError, ParseError, Result};
 pub use value::Span;
 
 #[cfg(feature = "serde")]
 #[cfg_attr(docsrs, doc(cfg(feature = "serde")))]
-pub use de::{from_bytes, from_str, Deserializer, NodeDeserializer, StreamDeserializer};
+pub use de::{Deserializer, NodeDeserializer, StreamDeserializer, from_bytes, from_str};
 
 #[cfg(test)]
 mod tests {

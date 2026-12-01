@@ -1,7 +1,7 @@
 use winnow::{
+    Parser,
     combinator::{alt, delimited, opt, trace},
     token::one_of,
-    Parser,
 };
 
 use crate::{

@@ -5,9 +5,9 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, opt, peek, preceded, repeat, terminated, trace},
     token::{one_of, take_while},
-    Parser,
 };
 
 use super::{chars, error::ParserError, input::InputStream, properties, spaces};

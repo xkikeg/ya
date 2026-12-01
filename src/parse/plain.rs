@@ -1,9 +1,9 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, not, opt, peek, preceded, repeat, terminated, trace},
     token::{one_of, take_while},
-    Parser,
 };
 
 use crate::value::Scalar;

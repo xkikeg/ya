@@ -1,6 +1,6 @@
 use winnow::combinator::{opt, terminated};
 use winnow::error::{StrContext, StrContextValue};
-use winnow::{combinator::trace, Parser};
+use winnow::{Parser, combinator::trace};
 
 use crate::value::Node;
 

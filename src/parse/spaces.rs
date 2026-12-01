@@ -5,10 +5,10 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, delimited, eof, opt, preceded, repeat, terminated, trace},
     error::{StrContext, StrContextValue},
     token::take_while,
-    Parser,
 };
 
 use super::{

@@ -1,11 +1,11 @@
 //! Characters library.
 
 use winnow::{
+    Parser,
     combinator::{alt, opt, repeat, trace},
     error::ParserError,
     stream::{Compare, Stream, StreamIsPartial},
     token::one_of,
-    Parser,
 };
 
 /// indicators.
