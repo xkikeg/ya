@@ -155,7 +155,7 @@ Deliberate non-goals -- these are decisions, not gaps, so don't "fix" them witho
   for rendering diagnostics, and nothing else -- **keep it minimal-dependency**: no
   `regex`, no `once_cell`, no `thiserror`; hand-write small matchers instead. Two direct
   dependencies is the budget, and a third needs a reason as good as those two. When bumping winnow,
-  check for combinator signature changes first; `annotate-snippets` sets the crate's MSRV (1.85.0),
+  check for combinator signature changes first; `annotate-snippets` sets the crate's MSRV (1.88.0),
   so a bump there is an MSRV decision.
 - **Recursive grammar rules must break the construction cycle with a hand-rolled closure.**
   Combinators like `preceded(a, b)` *store* their sub-parsers eagerly, so an eager cycle

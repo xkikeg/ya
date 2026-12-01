@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **MSRV is now 1.88.0** (was 1.85.0), the version `annotate-snippets` 0.12.18 needs. The
+  parser itself already needed 1.87 for `use<..>` bounds on trait methods.
+
 ## [0.4.0] - 2026-07-29
 
 Aligns the public API with
