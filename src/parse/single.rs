@@ -1,9 +1,9 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{not, opt, trace},
     token::{literal, take_while},
-    Parser,
 };
 
 use super::{

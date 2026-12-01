@@ -1,6 +1,6 @@
 use winnow::{
-    combinator::{alt, opt, trace},
     Parser,
+    combinator::{alt, opt, trace},
 };
 
 use crate::{

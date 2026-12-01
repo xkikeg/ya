@@ -4,7 +4,7 @@
 
 use std::borrow::Cow;
 
-use winnow::{combinator::trace, Parser};
+use winnow::{Parser, combinator::trace};
 
 use super::{
     double,

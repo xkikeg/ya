@@ -456,9 +456,11 @@ mod tests {
             Some(f64::NEG_INFINITY),
             tagged(StandardTag::Float, "-.inf").as_f64()
         );
-        assert!(tagged(StandardTag::Float, ".nan")
-            .as_f64()
-            .unwrap()
-            .is_nan());
+        assert!(
+            tagged(StandardTag::Float, ".nan")
+                .as_f64()
+                .unwrap()
+                .is_nan()
+        );
     }
 }

@@ -5,11 +5,11 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{alt, delimited, opt, preceded, repeat, trace},
     error::{StrContext, StrContextValue},
     stream::Stream,
     token::{one_of, take_while},
-    Parser,
 };
 
 use crate::value::{self, Content, Node};

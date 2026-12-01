@@ -1,7 +1,7 @@
 use winnow::{
+    Parser,
     error::{ContextError, ParseError},
     token::rest,
-    Parser,
 };
 
 use super::input::Input;

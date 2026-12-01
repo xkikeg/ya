@@ -6,9 +6,9 @@
 use std::borrow::Cow;
 
 use winnow::{
+    Parser,
     combinator::{delimited, trace},
     token::one_of,
-    Parser,
 };
 
 use super::{

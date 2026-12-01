@@ -1,10 +1,10 @@
 use std::collections::HashSet;
 
 use winnow::{
+    Parser,
     combinator::{alt, dispatch, empty, eof, opt, peek, preceded, repeat, terminated, trace},
     error::{StrContext, StrContextValue},
     token::{any, take_while},
-    Parser,
 };
 
 use crate::value::{self, Document};
@@ -659,8 +659,7 @@ mod tests {
     /// follow the previous document's content.
     #[test]
     fn document_markers_spec_example_9_2() {
-        let input =
-            "---\n- Mark McGwire\n- Sammy Sosa\n- Ken Griffey\n\n---\n- Chicago Cubs\n- St Louis Cardinals\n";
+        let input = "---\n- Mark McGwire\n- Sammy Sosa\n- Ken Griffey\n\n---\n- Chicago Cubs\n- St Louis Cardinals\n";
         assert_eq!(
             (
                 "",

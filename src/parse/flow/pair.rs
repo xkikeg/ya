@@ -1,5 +1,5 @@
 use winnow::combinator::{alt, preceded};
-use winnow::{combinator::trace, Parser};
+use winnow::{Parser, combinator::trace};
 
 use crate::parse::{
     context::{FlowKey, InFlow},

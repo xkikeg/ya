@@ -1,7 +1,7 @@
 use winnow::{
+    Parser,
     combinator::{preceded, trace},
     token::one_of,
-    Parser,
 };
 
 use crate::value::{Node, Span};

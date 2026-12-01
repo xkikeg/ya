@@ -65,7 +65,7 @@ pub(crate) fn single_document(mut documents: Documents<'_>) -> crate::Result<Doc
             return Ok(Document::new(Node::new(
                 Content::Empty,
                 Tag::Standard(StandardTag::Null),
-            )))
+            )));
         }
         Some(doc) => doc?,
     };
@@ -201,10 +201,12 @@ mod tests {
     #[test]
     fn parse_document_reads_an_empty_stream_as_null() {
         assert!(parse_document("").unwrap().as_node().is_null());
-        assert!(parse_document("# just a comment\n")
-            .unwrap()
-            .as_node()
-            .is_null());
+        assert!(
+            parse_document("# just a comment\n")
+                .unwrap()
+                .as_node()
+                .is_null()
+        );
     }
 
     #[test]

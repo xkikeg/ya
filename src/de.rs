@@ -31,11 +31,11 @@ use serde::de::{
     SeqAccess, VariantAccess, Visitor,
 };
 
-use crate::documents::{single_document, Documents};
-use crate::error::Excerpt;
-use crate::value::{parse_core_float, parse_core_int, parse_core_uint};
-use crate::value::{Content, MapEntry, Mapping, Node, Scalar, Span, StandardTag, Tag};
 use crate::Error;
+use crate::documents::{Documents, single_document};
+use crate::error::Excerpt;
+use crate::value::{Content, MapEntry, Mapping, Node, Scalar, Span, StandardTag, Tag};
+use crate::value::{parse_core_float, parse_core_int, parse_core_uint};
 
 /// Deserializes `input` as YAML into `T`.
 ///
