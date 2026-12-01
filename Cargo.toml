@@ -7,7 +7,6 @@ rust-version = "1.85.0"
 license = "Apache-2.0"
 description = "Yet Another YAML parser in pure Rust"
 repository = "https://github.com/xkikeg/ya"
-documentation = "https://docs.rs/ya"
 readme = "README.md"
 keywords = ["yaml", "parser", "serde", "winnow"]
 categories = ["parser-implementations", "encoding"]
