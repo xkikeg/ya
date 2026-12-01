@@ -6,11 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-01
+
 ### Changed
 
 - **MSRV is now 1.88.0** (was 1.85.0), the version `annotate-snippets` 0.12.18 needs. The
-  parser itself already needed 1.87 for `use<..>` bounds on trait methods.
-- Edition is now 2024 (was 2021).
+  parser itself already needed 1.87 for `use<..>` bounds on trait methods. ([#75])
+- Edition is now 2024 (was 2021). ([#76])
+- `Cargo.toml` now lists the repository, readme, keywords and categories, so crates.io shows
+  them. ([#74])
 
 ## [0.4.0] - 2026-07-29
 
@@ -169,3 +173,6 @@ Initial version.
 [#44]: https://github.com/xkikeg/ya/pull/44
 [#45]: https://github.com/xkikeg/ya/pull/45
 [#46]: https://github.com/xkikeg/ya/pull/46
+[#74]: https://github.com/xkikeg/ya/pull/74
+[#75]: https://github.com/xkikeg/ya/pull/75
+[#76]: https://github.com/xkikeg/ya/pull/76
