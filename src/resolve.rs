@@ -408,12 +408,13 @@ fn decode_tag_uri(uri: &str) -> String {
     let mut out = Vec::with_capacity(uri.len());
     let mut i = 0;
     while i < bytes.len() {
-        if bytes[i] == b'%' && i + 2 < bytes.len() {
-            if let Ok(byte) = u8::from_str_radix(&uri[i + 1..i + 3], 16) {
-                out.push(byte);
-                i += 3;
-                continue;
-            }
+        if bytes[i] == b'%'
+            && i + 2 < bytes.len()
+            && let Ok(byte) = u8::from_str_radix(&uri[i + 1..i + 3], 16)
+        {
+            out.push(byte);
+            i += 3;
+            continue;
         }
         let ch_len = uri[i..].chars().next().map_or(1, char::len_utf8);
         out.extend_from_slice(&bytes[i..i + ch_len]);
