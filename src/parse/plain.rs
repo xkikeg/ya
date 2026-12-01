@@ -137,7 +137,7 @@ where
 #[doc(alias = "ns-plain-first")]
 pub(super) fn non_space_plain_first<'i, Context, Input, Error>(
     _context: Context,
-) -> impl Parser<Input, char, Error>
+) -> impl Parser<Input, char, Error> + use<Context, Input, Error>
 where
     Context: FlowOrKey,
     Input: InputStream<'i>,
